@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>💰 Expense Tracker</h1>
+    <p>Manage your money with ease</p>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="summary">
+    <div><span>Income</span><b id="income">₹0.00</b></div>
+    <div><span>Expenses</span><b id="expense">₹0.00</b></div>
+    <div><span>Balance</span><b id="balance">₹0.00</b></div>
+  </section>
+
+  <section class="grid">
+
+    <div class="card">
+      <h2>Add Transaction</h2>
+      <p>Record your income or expense</p>
+
+      <form id="form">
+
+        <label>Type</label>
+        <select id="type">
+          <option value="expense">Expense</option>
+          <option value="income">Income</option>
+        </select>
+
+        <label>Amount</label>
+        <input id="amount" type="number" min="0.01"
+               placeholder="Enter amount" required>
+
+        <label>Category</label>
+        <select id="category">
+          <option>Food</option>
+          <option>Transport</option>
+          <option>Shopping</option>
+          <option>Bills</option>
+          <option>Entertainment</option>
+          <option>Health</option>
+          <option>Education</option>
+          <option>Salary</option>
+          <option>Freelance</option>
+          <option>Other</option>
+        </select>
+
+        <label>Date</label>
+        <input id="date" type="date" required>
+
+        <label>Description</label>
+        <input id="description"
+               placeholder="e.g. Monthly groceries"
+               maxlength="60" required>
+
+        <div class="buttons">
+          <button type="submit" id="submit">Add Transaction</button>
+          <button type="button" id="cancel" class="hide">Cancel</button>
+        </div>
+
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="title">
+        <div>
+          <h2>Transactions</h2>
+          <p>Your recent financial activity</p>
+        </div>
+        <button id="clear">Clear All</button>
+      </div>
+
+      <div class="filters">
+        <select id="filterType">
+          <option value="all">All Types</option>
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+
+        <select id="filterCategory">
+          <option value="all">All Categories</option>
+          <option>Food</option>
+          <option>Transport</option>
+          <option>Shopping</option>
+          <option>Bills</option>
+          <option>Entertainment</option>
+          <option>Health</option>
+          <option>Education</option>
+          <option>Salary</option>
+          <option>Freelance</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div id="list"></div>
+    </div>
+
+  </section>
+</main>
+
+<footer>© 2026 Expense Tracker | HTML, CSS & JavaScript</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

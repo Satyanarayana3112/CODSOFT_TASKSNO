@@ -1,0 +1,119 @@
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:Arial;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  min-height:100vh;
+  color:#222
+}
+
+.app{max-width:700px;width:92%;margin:40px auto}
+
+header{
+  color:white;display:flex;
+  justify-content:space-between;
+  align-items:center;margin-bottom:20px
+}
+
+h1{font-size:30px}
+header p{opacity:.8;margin-top:5px}
+
+button{
+  border:0;border-radius:8px;
+  padding:11px 16px;cursor:pointer
+}
+
+#theme{
+  border-radius:50%;
+  background:#ffffff33;color:white;font-size:18px
+}
+
+.card{
+  background:white;padding:22px;
+  border-radius:16px;
+  box-shadow:0 15px 40px #0003
+}
+
+form{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr auto;
+  gap:8px
+}
+
+input,select{
+  padding:11px;
+  border:1px solid #ddd;
+  border-radius:7px;
+  outline:0
+}
+
+form button{
+  background:#667eea;color:white
+}
+
+.stats{
+  display:flex;
+  justify-content:space-around;
+  margin:20px 0;
+  padding:12px;
+  background:#f5f6fa;
+  border-radius:8px
+}
+
+#search{width:70%;margin-bottom:12px}
+
+#filter{width:28%}
+
+ul{list-style:none}
+
+li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px;
+  margin:8px 0;
+  background:#f7f7fb;
+  border-left:4px solid #667eea;
+  border-radius:7px
+}
+
+li span{flex:1;cursor:pointer}
+
+.done{text-decoration:line-through;color:#999}
+
+.del{background:#ffe5e5;color:#e33;padding:7px}
+
+.edit{background:#e8eaff;color:#4f46e5;padding:7px}
+
+#empty{text-align:center;color:#999;padding:25px}
+
+.clear{
+  width:100%;
+  background:#e74c3c;
+  color:white;
+  margin-top:10px
+}
+
+footer{
+  text-align:center;
+  color:white;
+  margin-top:15px;
+  opacity:.8
+}
+
+body.dark{
+  background:linear-gradient(135deg,#141e30,#243b55);
+  color:white
+}
+
+body.dark .card{background:#1f2937}
+body.dark li,.dark .stats{background:#111827}
+body.dark input,body.dark select{
+  background:#111827;color:white;border-color:#374151
+}
+
+@media(max-width:650px){
+  form{grid-template-columns:1fr}
+  #search,#filter{width:100%}
+  .stats{font-size:13px}
+}
